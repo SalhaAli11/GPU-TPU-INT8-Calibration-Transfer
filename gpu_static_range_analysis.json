@@ -1,0 +1,42 @@
+{
+    "dataset": "WikiText-103 validation",
+    "sequences": 64,
+    "bf16_perplexity": 37.1532962820019,
+    "results": [
+        {
+            "multiplier": 1.0,
+            "perplexity": 77.3978514738646,
+            "increase_percent": 108.32028169559291
+        },
+        {
+            "multiplier": 1.5,
+            "perplexity": 62.01476039189105,
+            "increase_percent": 66.91590409955832
+        },
+        {
+            "multiplier": 2.0,
+            "perplexity": 50.93419078116561,
+            "increase_percent": 37.091983426083154
+        },
+        {
+            "multiplier": 3.0,
+            "perplexity": 41.85431389247401,
+            "increase_percent": 12.653029692951945
+        },
+        {
+            "multiplier": 4.0,
+            "perplexity": 43.2046027730618,
+            "increase_percent": 16.28740137921847
+        },
+        {
+            "multiplier": 8.0,
+            "perplexity": 85.99221109088974,
+            "increase_percent": 131.45244082298774
+        }
+    ],
+    "best_configuration": {
+        "multiplier": 3.0,
+        "perplexity": 41.85431389247401,
+        "increase_percent": 12.653029692951945
+    }
+}

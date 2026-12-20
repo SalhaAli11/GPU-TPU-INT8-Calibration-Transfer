@@ -1,0 +1,28 @@
+Device: cuda:0
+Calibration shape: (128, 256)
+Evaluation shape: (1108, 256)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+Converted projection layers: 48
+Layout check MAE: 0.0
+Layout check maximum error: 0.0
+Layout equivalence: True
+
+Checking: calibration_batch
+{
+    "gpu_perplexity": 63.677489054161306,
+    "cpu_perplexity": 64.58021928154336,
+    "logit_mae": 3.4669601917266846,
+    "logit_max_error": 38.5,
+    "gpu_finite": true,
+    "cpu_finite": true
+}
+
+Checking: validation_batch
+{
+    "gpu_perplexity": 70.22294654282094,
+    "cpu_perplexity": 69.89120005320854,
+    "logit_mae": 3.3647937774658203,
+    "logit_max_error": 56.0,
+    "gpu_finite": true,
+    "cpu_finite": true
+}

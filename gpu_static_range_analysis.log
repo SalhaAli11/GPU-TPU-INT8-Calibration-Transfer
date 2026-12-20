@@ -1,0 +1,14 @@
+Device: cuda:0
+Calibration shape: (128, 256)
+Evaluation shape: (1108, 256)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+Converted projection layers: 48
+Layout check MAE: 0.5602351427078247
+Layout check maximum error: 73.796875
+Layout equivalence: False
+Traceback (most recent call last):
+  File "/home/salha/Project17/main_experiment/static_range_analysis.py", line 5, in <module>
+    exec(source.split("# BF16 reference")[0])
+  File "<string>", line 14, in <module>
+  File "<string>", line 120, in <module>
+AssertionError: Dense conversion check failed

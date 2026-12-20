@@ -1,0 +1,11 @@
+{
+    "backend": "gpu",
+    "dataset": "FineWeb-Edu calibration subset",
+    "sequences": 128,
+    "perplexity": {
+        "bf16": 31.347127396763607,
+        "weight_only": 31.41970901196275,
+        "dynamic_int8": 31.634807023546603,
+        "static_int8": 61.219242633423875
+    }
+}

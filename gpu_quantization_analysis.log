@@ -1,0 +1,33 @@
+Device: cuda:0
+Calibration shape: (128, 256)
+Evaluation shape: (1108, 256)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+Converted projection layers: 48
+Layout check MAE: 0.0
+Layout check maximum error: 0.0
+Layout equivalence: True
+
+Evaluating: BF16
+Perplexity: 31.347127396763607
+
+Evaluating: weight_only
+Perplexity: 31.41970901196275
+
+Evaluating: dynamic_int8
+Perplexity: 31.634807023546603
+
+Evaluating: static_int8
+Perplexity: 61.219242633423875
+
+Final diagnostic results:
+{
+    "backend": "gpu",
+    "dataset": "FineWeb-Edu calibration subset",
+    "sequences": 128,
+    "perplexity": {
+        "bf16": 31.347127396763607,
+        "weight_only": 31.41970901196275,
+        "dynamic_int8": 31.634807023546603,
+        "static_int8": 61.219242633423875
+    }
+}

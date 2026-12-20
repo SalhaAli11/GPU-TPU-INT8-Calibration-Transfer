@@ -1,0 +1,20 @@
+Platform: Google Colab
+Accelerator: Google TPU v5e-1
+Topology: Single TPU chip
+JAX device: TPU_0(process=0,(0,0,0,0))
+Python: 3.13.18
+JAX: 0.11.2
+jaxlib: 0.11.2
+libtpu: 0.0.50
+Qwix: 0.1.10
+Flax: 0.12.12
+NumPy: 2.4.6
+
+JAX allocator memory limit: 16909336064 bytes
+Recorded process-level peak: 1777214976 bytes
+
+Compilation cache: Disabled
+Calibration precision: INT8
+Reference precision: BF16
+Batch size: 4
+Sequence length: 256

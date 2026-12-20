@@ -1,0 +1,11 @@
+{
+    "backend": "gpu",
+    "device": "cuda:0",
+    "precision": "BF16",
+    "perplexity": 45.38542511969283,
+    "evaluated_tokens": 282540,
+    "compile_time_s": 23.156323404999966,
+    "mean_latency_ms": 11.530961274368464,
+    "median_latency_ms": 11.421364999932848,
+    "p95_latency_ms": 14.514725800108861
+}

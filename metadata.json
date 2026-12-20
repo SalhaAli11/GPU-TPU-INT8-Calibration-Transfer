@@ -1,0 +1,22 @@
+{
+    "model": "openai-community/gpt2",
+    "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+    "calibration_dataset": "HuggingFaceFW/fineweb-edu",
+    "calibration_revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "evaluation_dataset": "Salesforce/wikitext",
+    "evaluation_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "evaluation_split": "test",
+    "sequence_length": 256,
+    "batch_size": 4,
+    "seed": 42,
+    "calibration_shape": [
+        128,
+        256
+    ],
+    "evaluation_shape": [
+        1108,
+        256
+    ],
+    "calibration_sha256": "399e654f736060aafb192dc14539f7c917a72cef50f4311b41d29c07a753688c",
+    "evaluation_sha256": "bd923ea6e61d1d2ca19180ffad2ca4297434dc3afd5a8800678980b948acdf78"
+}

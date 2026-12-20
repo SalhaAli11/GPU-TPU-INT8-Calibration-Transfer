@@ -1,0 +1,122 @@
+Device: cuda:0
+Calibration shape: (128, 256)
+Evaluation shape: (1108, 256)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+Converted projection layers: 48
+Layout check MAE: 0.0
+Layout check maximum error: 0.0
+Layout equivalence: True
+Initializing calibration...
+Calibration sequences: 4 / 128
+Calibration sequences: 8 / 128
+Calibration sequences: 12 / 128
+Calibration sequences: 16 / 128
+Calibration sequences: 20 / 128
+Calibration sequences: 24 / 128
+Calibration sequences: 28 / 128
+Calibration sequences: 32 / 128
+Calibration sequences: 36 / 128
+Calibration sequences: 40 / 128
+Calibration sequences: 44 / 128
+Calibration sequences: 48 / 128
+Calibration sequences: 52 / 128
+Calibration sequences: 56 / 128
+Calibration sequences: 60 / 128
+Calibration sequences: 64 / 128
+Calibration sequences: 68 / 128
+Calibration sequences: 72 / 128
+Calibration sequences: 76 / 128
+Calibration sequences: 80 / 128
+Calibration sequences: 84 / 128
+Calibration sequences: 88 / 128
+Calibration sequences: 92 / 128
+Calibration sequences: 96 / 128
+Calibration sequences: 100 / 128
+Calibration sequences: 104 / 128
+Calibration sequences: 108 / 128
+Calibration sequences: 112 / 128
+Calibration sequences: 116 / 128
+Calibration sequences: 120 / 128
+Calibration sequences: 124 / 128
+Calibration sequences: 128 / 128
+Calibrated projections: 48
+Calibration saved: results/gpu_gpt2_calibration.msgpack
+Stored INT8 values: 84934656
+Evaluating: bf16_dense
+bf16_dense evaluated sequences: 4
+bf16_dense evaluated sequences: 104
+bf16_dense evaluated sequences: 204
+bf16_dense evaluated sequences: 304
+bf16_dense evaluated sequences: 404
+bf16_dense evaluated sequences: 504
+bf16_dense evaluated sequences: 604
+bf16_dense evaluated sequences: 704
+bf16_dense evaluated sequences: 804
+bf16_dense evaluated sequences: 904
+bf16_dense evaluated sequences: 1004
+bf16_dense evaluated sequences: 1104
+Evaluating: int8_local
+int8_local evaluated sequences: 4
+int8_local evaluated sequences: 104
+int8_local evaluated sequences: 204
+int8_local evaluated sequences: 304
+int8_local evaluated sequences: 404
+int8_local evaluated sequences: 504
+int8_local evaluated sequences: 604
+int8_local evaluated sequences: 704
+int8_local evaluated sequences: 804
+int8_local evaluated sequences: 904
+int8_local evaluated sequences: 1004
+int8_local evaluated sequences: 1104
+{
+    "experiment": "local_static_int8",
+    "calibration_source": "gpu",
+    "calibration_sequences": 128,
+    "calibration_batches": 32,
+    "calibrated_projections": 48,
+    "calibration_init_s": 0.2779306619995623,
+    "calibration_compile_s": 2.8130574749993684,
+    "calibration_time_s": 1.176855355999578,
+    "quantization_time_s": 2.0599420469989127,
+    "calibration_file_bytes": 4243,
+    "layout_check_mae": 0.0,
+    "layout_check_max_error": 0.0,
+    "int8_parameter_values": 84934656,
+    "bf16_reference": {
+        "backend": "gpu",
+        "device": "cuda:0",
+        "precision": "bf16_dense",
+        "perplexity": 45.386829940548296,
+        "evaluated_tokens": 282540,
+        "compile_time_s": 0.001038997001160169,
+        "mean_latency_ms": 16.38717992046698,
+        "median_latency_ms": 16.162003001227276,
+        "p95_latency_ms": 20.081937999930233,
+        "parameter_bytes": 248879616,
+        "compiler_memory_estimate": {
+            "argument_size_in_bytes": 248883712,
+            "output_size_in_bytes": 102926336,
+            "temp_size_in_bytes": 138095896,
+            "alias_size_in_bytes": 0
+        }
+    },
+    "int8": {
+        "backend": "gpu",
+        "device": "cuda:0",
+        "precision": "int8_local",
+        "perplexity": 95.1610054683238,
+        "evaluated_tokens": 282540,
+        "compile_time_s": 3.213870173000032,
+        "mean_latency_ms": 14.286797050624541,
+        "median_latency_ms": 14.178366000123788,
+        "p95_latency_ms": 18.256815400673073,
+        "parameter_bytes": 164111040,
+        "compiler_memory_estimate": {
+            "argument_size_in_bytes": 164115136,
+            "output_size_in_bytes": 102926336,
+            "temp_size_in_bytes": 138095896,
+            "alias_size_in_bytes": 0
+        }
+    }
+}
+Experiment completed.

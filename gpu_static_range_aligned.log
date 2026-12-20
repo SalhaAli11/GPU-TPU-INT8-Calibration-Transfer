@@ -1,0 +1,74 @@
+Device: cuda:0
+Calibration shape: (128, 256)
+Evaluation shape: (1108, 256)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+Converted projection layers: 48
+Layout check MAE: 0.0
+Layout check maximum error: 0.0
+Layout equivalence: True
+Token indices sequence length is longer than the specified maximum sequence length for this model (248461 > 1024). Running this sequence through the model will result in indexing errors
+
+Evaluating: BF16 validation
+Perplexity: 37.1532962820019
+
+Evaluating: Static INT8 multiplier 1.0
+Perplexity: 77.3978514738646
+
+Evaluating: Static INT8 multiplier 1.5
+Perplexity: 62.01476039189105
+
+Evaluating: Static INT8 multiplier 2.0
+Perplexity: 50.93419078116561
+
+Evaluating: Static INT8 multiplier 3.0
+Perplexity: 41.85431389247401
+
+Evaluating: Static INT8 multiplier 4.0
+Perplexity: 43.2046027730618
+
+Evaluating: Static INT8 multiplier 8.0
+Perplexity: 85.99221109088974
+
+Final results:
+{
+    "dataset": "WikiText-103 validation",
+    "sequences": 64,
+    "bf16_perplexity": 37.1532962820019,
+    "results": [
+        {
+            "multiplier": 1.0,
+            "perplexity": 77.3978514738646,
+            "increase_percent": 108.32028169559291
+        },
+        {
+            "multiplier": 1.5,
+            "perplexity": 62.01476039189105,
+            "increase_percent": 66.91590409955832
+        },
+        {
+            "multiplier": 2.0,
+            "perplexity": 50.93419078116561,
+            "increase_percent": 37.091983426083154
+        },
+        {
+            "multiplier": 3.0,
+            "perplexity": 41.85431389247401,
+            "increase_percent": 12.653029692951945
+        },
+        {
+            "multiplier": 4.0,
+            "perplexity": 43.2046027730618,
+            "increase_percent": 16.28740137921847
+        },
+        {
+            "multiplier": 8.0,
+            "perplexity": 85.99221109088974,
+            "increase_percent": 131.45244082298774
+        }
+    ],
+    "best_configuration": {
+        "multiplier": 3.0,
+        "perplexity": 41.85431389247401,
+        "increase_percent": 12.653029692951945
+    }
+}

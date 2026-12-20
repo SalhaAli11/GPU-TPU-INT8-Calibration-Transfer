@@ -1,0 +1,18 @@
+{
+    "calibration_batch": {
+        "gpu_perplexity": 63.677489054161306,
+        "cpu_perplexity": 64.19669174980542,
+        "logit_mae": 4.919151306152344,
+        "logit_max_error": 61.0,
+        "gpu_finite": true,
+        "cpu_finite": true
+    },
+    "validation_batch": {
+        "gpu_perplexity": 70.22294654282094,
+        "cpu_perplexity": 67.40550669759331,
+        "logit_mae": 3.92406964302063,
+        "logit_max_error": 35.875,
+        "gpu_finite": true,
+        "cpu_finite": true
+    }
+}
